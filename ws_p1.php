@@ -72,3 +72,4 @@ echo <<<_TAIL1
 </html>
 _TAIL1;
 ?>
+///cann use for multiple checked boxes to be submitted e.g. which analyses to run, output sections to display,sequence filtters to apply??

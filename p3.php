@@ -50,3 +50,5 @@ echo <<<_TAIL1
 _TAIL1;
 
 ?>
+
+///radio button to choose one analysis option, calculating and displaying summary statistics. can be adapted into sequence statistics panel and radio buttons for an analysis choice like pairwise identity

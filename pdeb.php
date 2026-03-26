@@ -21,3 +21,4 @@ echo <<<_TAIL1
 _TAIL1;
 
 ?>
+///could use for debug page to show what is stored in session?

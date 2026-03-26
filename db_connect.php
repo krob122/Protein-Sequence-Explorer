@@ -8,7 +8,7 @@ $options = [
     PDO::ATTR_EMULATE_PREPARES   => false,
     ];
     try{
-    $pdo = new PDO($dsn, $user, $pass, $options);
+    $pdo = new PDO($dsn, $username, $password, $options);
     }
     catch (PDOException $e) {
     exit('Database connection failed: ' . $e->getMessage());
