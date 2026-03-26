@@ -14,5 +14,4 @@ $options = [
     exit('Database connection failed: ' . $e->getMessage());
 }
 
-?>
 

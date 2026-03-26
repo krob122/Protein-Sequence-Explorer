@@ -1,6 +1,9 @@
 <?php
 session_start();
 require_once 'db_connect.php';
+
+$errormsg = '';
+
 if(isset($_POST['protein_family']) &&
    isset($_POST['taxonomic_group'])) {
    $_SESSION['protein_family'] = trim($_POST['protein_family']);
@@ -24,7 +27,7 @@ if(isset($_POST['protein_family']) &&
    } elseif (empty($taxonomic_group)) {
        $errormsg = 'Taxonomic group is required.';
    } elseif (!empty($max_sequences) && (!is_numeric($max_sequences) or (int)$max_sequences <= 0)) {
-       $errormsg = 'Maximum number of sequences must be a positive number'
+       $errormsg = 'Maximum number of sequences must be a positive number';
    } elseif (!empty($min_length) && (!is_numeric($min_length) or (int)$min_length <= 0)) {
         $errormsg = "Minimum sequence length must be a positive number.";
    } elseif (!empty($max_length) && (!is_numeric($max_length) or (int)$max_length <= 0)) {
@@ -32,6 +35,35 @@ if(isset($_POST['protein_family']) &&
    } elseif (!empty($min_length) && !empty($max_length) && (int)$min_length > (int)$max_length) {
         $errormsg = "Minimum sequence length cannot be greater than maximum sequence length.";
    }  
+   
+   if ($errormsg === '' && $use_example == 1) {
+       header('Location: results.php?analysis_id=2');
+       exit();
+   }
+   
+   
+   
+   if ($errormsg === '') {
+       $stmt = $pdo->prepare('
+           INSERT INTO analyses
+           (protein_family, taxonomic_group, use_example, max_sequences, min_length, max_length)
+           VALUES (?, ?, ?, ?, ?, ?)
+       ');
+       
+       $stmt->execute([
+           $protein_family,
+           $taxonomic_group,
+           $use_example,
+           $max_sequences !== '' ? (int)$max_sequences : null,
+           $min_length !== '' ? (int)$min_length : null,
+           $max_length !== '' ? (int)$max_length : null
+       ]);
+       
+       $analysis_id = $pdo->lastInsertId();
+       
+       header('Location: results.php?analysis_id=' . $analysis_id);
+       exit();
+   }
        
 } else {
     header('Location: complib.php');
@@ -50,28 +82,12 @@ if(isset($_POST['protein_family']) &&
 
 <h1>Analysis Request Complete</h1>
 
-<?php if ($error !== ""): ?>
-    <p><?php echo htmlspecialchars($error); ?></p>
-    <p><a href="complib.php">Back<\a></p>
-
-<?php else: ?>
-
-<p><strong>Protein family:</strong> <?php echo htmlspecialchars($protein_family); ?></p>
-<p><strong>Taxonomic group:</strong> <?php echo htmlspecialchars($taxonomic_group); ?></p>
-<p><strong>Use example dataset?</strong> <?php echo $use_example ? 'Yes' : 'No'; ?></p>
-<p><strong>Maximum number of sequences:</strong>
-        <?php echo $max_sequences !== '' ? htmlspecialchars($max_sequences) : 'Not set'; ?>
-    </p>
-    <p><strong>Minimum sequence length:</strong>
-        <?php echo $min_length !== '' ? htmlspecialchars($min_length) : 'Not set'; ?>
-    </p>
-    <p><strong>Maximum sequence length:</strong>
-        <?php echo $max_length !== '' ? htmlspecialchars($max_length) : 'Not set'; ?>
-    </p>
+<?php if ($errormsg !== ''): ?>
+    <p><?php echo htmlspecialchars($errormsg); ?></p>
+    <p><a href='complib.php'>Back</a></p>
 <?php endif; ?>
 
 </body>
 </html>
 
 
-/// only the last error  found will be shown so they overwrite one another - use elseif?///
