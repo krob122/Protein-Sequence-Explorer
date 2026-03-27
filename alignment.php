@@ -40,13 +40,12 @@ if (isset($_GET['analysis_id']) && is_numeric($_GET['analysis_id'])) {
                 if ($existing) {
                     $update = $pdo->prepare('
                         UPDATE alignment_output
-                        SET filtered_fasta_path = ?, alignment_file_path = ?, status = ?
+                        SET filtered_fasta_path = ?, alignment_file_path = ?
                         WHERE analysis_id = ?
                     ');
                     $update->execute([
                         $filtered_fasta,
                         $alignment_file,
-                        'aligned',
                         $analysis_id
                     ]);
                 } else {
