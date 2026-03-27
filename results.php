@@ -13,7 +13,7 @@ if (isset($_GET['analysis_id']) && is_numeric($_GET['analysis_id'])) {
     $row = $stmt->fetch();
 
     if ($row && $row['use_example'] == 1) {
-        $fasta_file = 'aves_g6pc_example.fasta';
+        $fasta_file = __DIR__ .'/aves_g6pc_example.fasta';
 
         if (file_exists($fasta_file)) {
             $lines = file($fasta_file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
@@ -36,6 +36,46 @@ if (isset($_GET['analysis_id']) && is_numeric($_GET['analysis_id'])) {
             if ($header !== null) {
                 $records[] = [$header, $sequence];
             }
+            
+            $raw_records = count($records);
+            $filtered_records = [];
+            foreach ($records as [$header, $sequence]) {
+                $header_lower = strtolower($header);
+                if (strpos($header_lower, 'partial') !== false) continue;
+                if (strpos($header_lower, 'unverified') !== false) continue;
+                if (strpos($header_lower, 'low quality') !== false) continue;
+                if (strpos($header_lower, 'predicted') !== false) continue;
+                
+                $filtered_records[] = [$header, $sequence];
+            }
+            
+            if (!empty($row['max_sequences'])) {
+                $filtered_records = array_slice($filtered_records, 0, $row['max_sequences']);
+            }
+            
+            $filtered_count = count($filtered_records);
+            $records = $filtered_records;
+            
+            $output_path = __DIR__ . '/outputs/analysis_' . $analysis_id;
+            $output_fasta = $output_path . '/filtered.fasta';
+            
+            if (!is_dir($output_path)) {
+                die('Output directory does not exist');
+            }
+            
+            $output_fasta = $output_path . '/filtered.fasta';
+            
+            $fasta_content = '';
+            
+            foreach ($records as [$header, $sequence]) {
+                $fasta_content .= '>' . $header . PHP_EOL;
+                $fasta_content .= $sequence . PHP_EOL;
+            }
+            
+            file_put_contents($output_fasta, $fasta_content);
+                
+                
+            
         }
     }
 }
@@ -70,6 +110,17 @@ if (isset($_GET['analysis_id']) && is_numeric($_GET['analysis_id'])) {
 
 <p><strong>Maximum sequence length:</strong>
     <?php echo $row['max_length'] !== null ? htmlspecialchars($row['max_length']) : 'Not set'; ?>
+</p>
+
+<p><strong>Raw sequences:</strong> <?php echo $raw_records; ?></p>
+<p><strong>Filtered sequences:</strong> <?php echo $filtered_count; ?></p>
+<p><strong>Sequences removed:</strong> <?php echo $raw_records - $filtered_count; ?></p>
+<p><strong>Filtered FASTA file:</strong> <?php echo htmlspecialchars($output_fasta); ?></p>
+
+<p>
+    <a href='alignment.php?analysis_id=<?php echo urlencode($analysis_id); ?>'>
+        Run Clustal Omega analysis
+    </a>
 </p>
 
 <?php if ($row['use_example'] == 1): ?>
