@@ -36,11 +36,6 @@ if(isset($_POST['protein_family']) &&
         $errormsg = "Minimum sequence length cannot be greater than maximum sequence length.";
    }  
    
-   if ($errormsg === '' && $use_example == 1) {
-       header('Location: results.php?analysis_id=2');
-       exit();
-   }
-   
    
    
    if ($errormsg === '') {
