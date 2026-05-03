@@ -1,0 +1,27 @@
+########################################
+# Program: patmatmotifs
+# Rundate: Tue 31 Mar 2026 20:41:15
+# Commandline: patmatmotifs
+#    -sequence /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_72/filtered.fasta
+#    -outfile /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_72/motifs.tbl
+#    -rformat2 table
+# Report_format: table
+# Report_file: /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_72/motifs.tbl
+########################################
+
+#=======================================
+#
+# Sequence: HBA_CROCR     from: 1   to: 141
+# HitCount: 1
+#
+# Full: No
+# Prune: Yes
+# Data_file: /usr/share/EMBOSS/data/PROSITE/prosite.lines
+#
+#=======================================
+
+  Start     End   Score Motif    
+     58      61       4 AMIDATION
+
+#---------------------------------------
+#---------------------------------------

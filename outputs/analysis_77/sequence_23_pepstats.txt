@@ -1,0 +1,48 @@
+PEPSTATS of CYB_SCYMA from 1 to 308
+
+Molecular weight = 34478.97  		Residues = 308   
+Average Residue Weight  = 111.945 	Charge   = 8.0   
+Isoelectric Point = 8.4730
+A280 Molar Extinction Coefficients  = 64400 (reduced)   64650 (cystine bridges)
+A280 Extinction Coefficients 1mg/ml = 1.868 (reduced)   1.875 (cystine bridges)
+Improbability of expression in inclusion bodies = 0.777
+
+Residue		Number		Mole%		DayhoffStat
+A = Ala		22		7.143  		0.831  	
+B = Asx		0		0.000  		0.000  	
+C = Cys		4		1.299  		0.448  	
+D = Asp		5		1.623  		0.295  	
+E = Glu		6		1.948  		0.325  	
+F = Phe		26		8.442  		2.345  	
+G = Gly		23		7.468  		0.889  	
+H = His		10		3.247  		1.623  	
+I = Ile		25		8.117  		1.804  	
+J = ---		0		0.000  		0.000  	
+K = Lys		7		2.273  		0.344  	
+L = Leu		50		16.234 		2.194  	
+M = Met		11		3.571  		2.101  	
+N = Asn		13		4.221  		0.982  	
+O = ---		0		0.000  		0.000  	
+P = Pro		18		5.844  		1.124  	
+Q = Gln		6		1.948  		0.500  	
+R = Arg		7		2.273  		0.464  	
+S = Ser		17		5.519  		0.788  	
+T = Thr		25		8.117  		1.331  	
+U = ---		0		0.000  		0.000  	
+V = Val		14		4.545  		0.689  	
+W = Trp		9		2.922  		2.248  	
+X = Xaa		0		0.000  		0.000  	
+Y = Tyr		10		3.247  		0.955  	
+Z = Glx		0		0.000  		0.000  	
+
+Property	Residues		Number		Mole%
+Tiny		(A+C+G+S+T)		91		29.545
+Small		(A+B+C+D+G+N+P+S+T+V)	141		45.779
+Aliphatic	(A+I+L+V)		111		36.039
+Aromatic	(F+H+W+Y)		55		17.857
+Non-polar	(A+C+F+G+I+L+M+P+V+W+Y)	212		68.831
+Polar		(D+E+H+K+N+Q+R+S+T+Z)	96		31.169
+Charged		(B+D+E+H+K+R+Z)		35		11.364
+Basic		(H+K+R)			24		 7.792
+Acidic		(B+D+E+Z)		11		 3.571
+

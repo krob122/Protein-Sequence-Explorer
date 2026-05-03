@@ -1,4 +1,6 @@
 <?php
+// Connect to the SQL database
+// Adapted from https://phpdelusions.net/pdo
 require_once 'login.php';
 
 $dsn = "mysql:host=$hostname;dbname=$database;charset=$charset";

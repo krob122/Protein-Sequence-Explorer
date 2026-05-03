@@ -1,0 +1,48 @@
+PEPSTATS of TNFA_TRIVU from 1 to 233
+
+Molecular weight = 25704.69  		Residues = 233   
+Average Residue Weight  = 110.321 	Charge   = -4.5  
+Isoelectric Point = 4.9241
+A280 Molar Extinction Coefficients  = 22920 (reduced)   23170 (cystine bridges)
+A280 Extinction Coefficients 1mg/ml = 0.892 (reduced)   0.901 (cystine bridges)
+Probability of expression in inclusion bodies = 0.524
+
+Residue		Number		Mole%		DayhoffStat
+A = Ala		18		7.725  		0.898  	
+B = Asx		0		0.000  		0.000  	
+C = Cys		5		2.146  		0.740  	
+D = Asp		11		4.721  		0.858  	
+E = Glu		16		6.867  		1.144  	
+F = Phe		8		3.433  		0.954  	
+G = Gly		17		7.296  		0.869  	
+H = His		3		1.288  		0.644  	
+I = Ile		7		3.004  		0.668  	
+J = ---		0		0.000  		0.000  	
+K = Lys		12		5.150  		0.780  	
+L = Leu		40		17.167 		2.320  	
+M = Met		5		2.146  		1.262  	
+N = Asn		7		3.004  		0.699  	
+O = ---		0		0.000  		0.000  	
+P = Pro		9		3.863  		0.743  	
+Q = Gln		12		5.150  		1.321  	
+R = Arg		9		3.863  		0.788  	
+S = Ser		16		6.867  		0.981  	
+T = Thr		13		5.579  		0.915  	
+U = ---		0		0.000  		0.000  	
+V = Val		15		6.438  		0.975  	
+W = Trp		2		0.858  		0.660  	
+X = Xaa		0		0.000  		0.000  	
+Y = Tyr		8		3.433  		1.010  	
+Z = Glx		0		0.000  		0.000  	
+
+Property	Residues		Number		Mole%
+Tiny		(A+C+G+S+T)		69		29.614
+Small		(A+B+C+D+G+N+P+S+T+V)	111		47.639
+Aliphatic	(A+I+L+V)		80		34.335
+Aromatic	(F+H+W+Y)		21		 9.013
+Non-polar	(A+C+F+G+I+L+M+P+V+W+Y)	134		57.511
+Polar		(D+E+H+K+N+Q+R+S+T+Z)	99		42.489
+Charged		(B+D+E+H+K+R+Z)		51		21.888
+Basic		(H+K+R)			24		10.300
+Acidic		(B+D+E+Z)		27		11.588
+

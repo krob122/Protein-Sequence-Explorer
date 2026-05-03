@@ -1,0 +1,27 @@
+########################################
+# Program: patmatmotifs
+# Rundate: Wed  1 Apr 2026 10:06:01
+# Commandline: patmatmotifs
+#    -sequence /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_77/filtered.fasta
+#    -outfile /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_77/motifs.tbl
+#    -rformat2 table
+# Report_format: table
+# Report_file: /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_77/motifs.tbl
+########################################
+
+#=======================================
+#
+# Sequence: CAA36628.1     from: 1   to: 227
+# HitCount: 1
+#
+# Full: No
+# Prune: Yes
+# Data_file: /usr/share/EMBOSS/data/PROSITE/prosite.lines
+#
+#=======================================
+
+  Start     End   Score Motif 
+    158     206      49 COX2  
+
+#---------------------------------------
+#---------------------------------------

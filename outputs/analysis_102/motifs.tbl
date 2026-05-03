@@ -1,0 +1,28 @@
+########################################
+# Program: patmatmotifs
+# Rundate: Wed 22 Apr 2026 15:38:43
+# Commandline: patmatmotifs
+#    -sequence /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_102/filtered.fasta
+#    -outfile /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_102/motifs.tbl
+#    -rformat2 table
+# Report_format: table
+# Report_file: /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_102/motifs.tbl
+########################################
+
+#=======================================
+#
+# Sequence: KPYM_CHICK     from: 1   to: 530
+# HitCount: 2
+#
+# Full: No
+# Prune: Yes
+# Data_file: /usr/share/EMBOSS/data/PROSITE/prosite.lines
+#
+#=======================================
+
+  Start     End   Score Motif          
+    293     295       3 RGD            
+    264     276      13 PYRUVATE_KINASE
+
+#---------------------------------------
+#---------------------------------------

@@ -1,8 +1,1 @@
-outputs/
-*.png
-*.txt
-*.fasta
-*.csv
 login.php
-myenv/
-

@@ -1,0 +1,29 @@
+########################################
+# Program: patmatmotifs
+# Rundate: Thu  2 Apr 2026 21:35:42
+# Commandline: patmatmotifs
+#    -sequence /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_80/filtered.fasta
+#    -outfile /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_80/motifs.tbl
+#    -rformat2 table
+# Report_format: table
+# Report_file: /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_80/motifs.tbl
+########################################
+
+#=======================================
+#
+# Sequence: CDC25_YEAST     from: 1   to: 1589
+# HitCount: 3
+#
+# Full: No
+# Prune: Yes
+# Data_file: /usr/share/EMBOSS/data/PROSITE/prosite.lines
+#
+#=======================================
+
+  Start     End   Score Motif    
+   1578    1581       4 AMIDATION
+    590     593       4 AMIDATION
+   1456    1488      33 RASGEF   
+
+#---------------------------------------
+#---------------------------------------

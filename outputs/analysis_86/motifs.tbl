@@ -1,0 +1,28 @@
+########################################
+# Program: patmatmotifs
+# Rundate: Fri 17 Apr 2026 14:07:12
+# Commandline: patmatmotifs
+#    -sequence /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_86/filtered.fasta
+#    -outfile /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_86/motifs.tbl
+#    -rformat2 table
+# Report_format: table
+# Report_file: /localdisk/home/s2223599/public_html/Website_independent/outputs/analysis_86/motifs.tbl
+########################################
+
+#=======================================
+#
+# Sequence: ADP88813.1     from: 1   to: 440
+# HitCount: 2
+#
+# Full: No
+# Prune: Yes
+# Data_file: /usr/share/EMBOSS/data/PROSITE/prosite.lines
+#
+#=======================================
+
+  Start     End   Score Motif        
+    345     347       3 RGD          
+     21      54      34 OX2_COVAL_FAD
+
+#---------------------------------------
+#---------------------------------------

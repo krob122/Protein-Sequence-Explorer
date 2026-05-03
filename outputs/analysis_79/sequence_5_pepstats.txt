@@ -1,0 +1,48 @@
+PEPSTATS of CAA78356.1 from 1 to 517
+
+Molecular weight = 59525.32  		Residues = 517   
+Average Residue Weight  = 115.136 	Charge   = 16.0  
+Isoelectric Point = 9.4887
+A280 Molar Extinction Coefficients  = 72310 (reduced)   72435 (cystine bridges)
+A280 Extinction Coefficients 1mg/ml = 1.215 (reduced)   1.217 (cystine bridges)
+Improbability of expression in inclusion bodies = 0.768
+
+Residue		Number		Mole%		DayhoffStat
+A = Ala		27		5.222  		0.607  	
+B = Asx		0		0.000  		0.000  	
+C = Cys		3		0.580  		0.200  	
+D = Asp		25		4.836  		0.879  	
+E = Glu		31		5.996  		0.999  	
+F = Phe		35		6.770  		1.881  	
+G = Gly		33		6.383  		0.760  	
+H = His		14		2.708  		1.354  	
+I = Ile		23		4.449  		0.989  	
+J = ---		0		0.000  		0.000  	
+K = Lys		33		6.383  		0.967  	
+L = Leu		60		11.605 		1.568  	
+M = Met		8		1.547  		0.910  	
+N = Asn		23		4.449  		1.035  	
+O = ---		0		0.000  		0.000  	
+P = Pro		23		4.449  		0.856  	
+Q = Gln		26		5.029  		1.289  	
+R = Arg		32		6.190  		1.263  	
+S = Ser		31		5.996  		0.857  	
+T = Thr		26		5.029  		0.824  	
+U = ---		0		0.000  		0.000  	
+V = Val		37		7.157  		1.084  	
+W = Trp		8		1.547  		1.190  	
+X = Xaa		0		0.000  		0.000  	
+Y = Tyr		19		3.675  		1.081  	
+Z = Glx		0		0.000  		0.000  	
+
+Property	Residues		Number		Mole%
+Tiny		(A+C+G+S+T)		120		23.211
+Small		(A+B+C+D+G+N+P+S+T+V)	228		44.101
+Aliphatic	(A+I+L+V)		147		28.433
+Aromatic	(F+H+W+Y)		76		14.700
+Non-polar	(A+C+F+G+I+L+M+P+V+W+Y)	276		53.385
+Polar		(D+E+H+K+N+Q+R+S+T+Z)	241		46.615
+Charged		(B+D+E+H+K+R+Z)		135		26.112
+Basic		(H+K+R)			79		15.280
+Acidic		(B+D+E+Z)		56		10.832
+

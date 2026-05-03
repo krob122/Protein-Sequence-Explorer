@@ -1,0 +1,48 @@
+PEPSTATS of CYB_CORME from 1 to 79
+
+Molecular weight = 8931.47   		Residues = 79    
+Average Residue Weight  = 113.057 	Charge   = 4.0   
+Isoelectric Point = 8.5015
+A280 Molar Extinction Coefficients  = 18450 (reduced)   18575 (cystine bridges)
+A280 Extinction Coefficients 1mg/ml = 2.066 (reduced)   2.080 (cystine bridges)
+Improbability of expression in inclusion bodies = 0.746
+
+Residue		Number		Mole%		DayhoffStat
+A = Ala		8		10.127 		1.178  	
+B = Asx		0		0.000  		0.000  	
+C = Cys		2		2.532  		0.873  	
+D = Asp		1		1.266  		0.230  	
+E = Glu		1		1.266  		0.211  	
+F = Phe		5		6.329  		1.758  	
+G = Gly		6		7.595  		0.904  	
+H = His		4		5.063  		2.532  	
+I = Ile		6		7.595  		1.688  	
+J = ---		0		0.000  		0.000  	
+K = Lys		1		1.266  		0.192  	
+L = Leu		12		15.190 		2.053  	
+M = Met		3		3.797  		2.234  	
+N = Asn		5		6.329  		1.472  	
+O = ---		0		0.000  		0.000  	
+P = Pro		0		0.000  		0.000  	
+Q = Gln		1		1.266  		0.325  	
+R = Arg		3		3.797  		0.775  	
+S = Ser		4		5.063  		0.723  	
+T = Thr		7		8.861  		1.453  	
+U = ---		0		0.000  		0.000  	
+V = Val		3		3.797  		0.575  	
+W = Trp		2		2.532  		1.947  	
+X = Xaa		0		0.000  		0.000  	
+Y = Tyr		5		6.329  		1.862  	
+Z = Glx		0		0.000  		0.000  	
+
+Property	Residues		Number		Mole%
+Tiny		(A+C+G+S+T)		27		34.177
+Small		(A+B+C+D+G+N+P+S+T+V)	36		45.570
+Aliphatic	(A+I+L+V)		29		36.709
+Aromatic	(F+H+W+Y)		16		20.253
+Non-polar	(A+C+F+G+I+L+M+P+V+W+Y)	52		65.823
+Polar		(D+E+H+K+N+Q+R+S+T+Z)	27		34.177
+Charged		(B+D+E+H+K+R+Z)		10		12.658
+Basic		(H+K+R)			8		10.127
+Acidic		(B+D+E+Z)		2		 2.532
+

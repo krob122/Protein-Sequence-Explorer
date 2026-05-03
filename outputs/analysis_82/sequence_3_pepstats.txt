@@ -1,0 +1,48 @@
+PEPSTATS of OSTCN_FELCA from 1 to 49
+
+Molecular weight = 5495.14   		Residues = 49    
+Average Residue Weight  = 112.146 	Charge   = -4.5  
+Isoelectric Point = 4.1313
+A280 Molar Extinction Coefficients  = 5960 (reduced)   6085 (cystine bridges)
+A280 Extinction Coefficients 1mg/ml = 1.085 (reduced)   1.107 (cystine bridges)
+Probability of expression in inclusion bodies = 0.868
+
+Residue		Number		Mole%		DayhoffStat
+A = Ala		5		10.204 		1.187  	
+B = Asx		0		0.000  		0.000  	
+C = Cys		2		4.082  		1.407  	
+D = Asp		5		10.204 		1.855  	
+E = Glu		4		8.163  		1.361  	
+F = Phe		2		4.082  		1.134  	
+G = Gly		4		8.163  		0.972  	
+H = His		1		2.041  		1.020  	
+I = Ile		2		4.082  		0.907  	
+J = ---		0		0.000  		0.000  	
+K = Lys		1		2.041  		0.309  	
+L = Leu		5		10.204 		1.379  	
+M = Met		0		0.000  		0.000  	
+N = Asn		1		2.041  		0.475  	
+O = ---		0		0.000  		0.000  	
+P = Pro		7		14.286 		2.747  	
+Q = Gln		1		2.041  		0.523  	
+R = Arg		3		6.122  		1.249  	
+S = Ser		0		0.000  		0.000  	
+T = Thr		1		2.041  		0.335  	
+U = ---		0		0.000  		0.000  	
+V = Val		1		2.041  		0.309  	
+W = Trp		0		0.000  		0.000  	
+X = Xaa		0		0.000  		0.000  	
+Y = Tyr		4		8.163  		2.401  	
+Z = Glx		0		0.000  		0.000  	
+
+Property	Residues		Number		Mole%
+Tiny		(A+C+G+S+T)		12		24.490
+Small		(A+B+C+D+G+N+P+S+T+V)	26		53.061
+Aliphatic	(A+I+L+V)		13		26.531
+Aromatic	(F+H+W+Y)		7		14.286
+Non-polar	(A+C+F+G+I+L+M+P+V+W+Y)	32		65.306
+Polar		(D+E+H+K+N+Q+R+S+T+Z)	17		34.694
+Charged		(B+D+E+H+K+R+Z)		14		28.571
+Basic		(H+K+R)			5		10.204
+Acidic		(B+D+E+Z)		9		18.367
+

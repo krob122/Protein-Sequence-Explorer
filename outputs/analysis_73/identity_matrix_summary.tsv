@@ -1,0 +1,9 @@
+metric	value
+num_sequences	39.0
+mean_identity	85.83
+median_identity	85.39
+max_identity	100.0
+min_identity	73.6
+identical_pairs	7.0
+high_similarity_pairs	734.0
+low_similarity_pairs	0.0
